@@ -4,8 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "build": "webpack -d --watch",
-    "start": "nodemon server/index.js",
+    "build": "node init && webpack -d --watch",
+    "start": "node init && nodemon server/index.js",
     "seed": "node database/seed.js"
   },
   "repository": {
@@ -34,7 +34,7 @@
     "body-parser": "^1.19.0",
     "cors": "^2.8.5",
     "dotenv": "^8.2.0",
-    "express": "^4.17.1",
+    "express": "^4.17.3",
     "faker": "^4.1.0",
     "mongoose": "^5.8.10",
     "morgan": "^1.9.1",
